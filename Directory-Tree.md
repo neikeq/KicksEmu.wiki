@@ -1,0 +1,33 @@
+- **.idea:**
+  - IntelliJ Idea configuration folder.
+- **data:**
+  - **config:**
+    - The default configuration files are stored here.
+    - If a configuration file cannot be located/loaded, the application will initialize its configuration with the default variables.
+    - The application can initialize with a different configuration file if the first argument of the application represents a valid configuration file name.
+  - **lang:**
+    - This folder contains all the translation files.
+    - The name of the files must follow this format: `lang_<acronym>.properties`, where the acronym to be loaded is decided by value of `lang` in the configuration file.
+  - **table:**
+    - Contains all the game table files that may be useful/required for different operations.
+- **doc:**
+  - This folder contains documentation about the game, packets, etc.
+- **extras:**
+  - This directory may contain other stuff that may be required for the project.
+  - **admin-panel:**
+    - Admin panel designed to make moderation actions easier.
+  - **scripts:**
+    - This directory may contain scripts to automate some development processes. Mostly written in Python.
+    - **files_compression:**
+      - Contains scripts for compressing/decompressing client resources and converting binary tables to csv tables.
+  - **sql:**
+    - All the database files are stored here.
+  - **web:**
+    - Sources for very basic sign-up and password changing functionality. More of an example than an usable site.
+- **lib:**
+  - This directory contains all the project dependencies.
+- **logs:**
+  - This is the directory where all the logs are written to.
+  - If logging is enabled, and this folder does not exist, the application will try to create it automatically. In case of failure when creating this folder, logging will be disabled.
+- **src:**
+  - Sources Root of the project.
