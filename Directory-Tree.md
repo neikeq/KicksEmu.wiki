@@ -1,3 +1,5 @@
+This is a short resume of the repository directories:
+
 - **.idea:**
   - IntelliJ Idea configuration folder.
 - **data:**
