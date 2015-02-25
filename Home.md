@@ -1,6 +1,6 @@
 Welcome to the KicksEmu wiki!
 
-#### Pages:
+### Pages:
 
 [**Home**](https://github.com/neikeq/KicksEmu/wiki)
 
