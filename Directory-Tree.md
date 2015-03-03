@@ -14,13 +14,13 @@ This is a short resume of the repository directories:
     - Contains all the game table files that may be useful/required for different operations.
 - **doc:**
   - This folder contains documentation about the game, packets, etc.
-- **extras:**
+- **misc:**
   - This directory may contain other stuff that may be required for the project.
   - **admin-panel:**
     - Admin panel designed to make moderation actions easier.
   - **scripts:**
     - This directory may contain scripts to automate some development processes. Mostly written in Python.
-    - **files_compression:**
+    - **compression:**
       - Contains scripts for compressing/decompressing client resources and converting binary tables to csv tables.
   - **sql:**
     - All the database files are stored here.
