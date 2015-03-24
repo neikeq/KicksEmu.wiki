@@ -1,23 +1,27 @@
-- **Misc:**
+##### Misc
   - [ ] Different password for deleting characters
   - [ ] Disconnect accounts connected to the running server on startup
   - [ ] Quests system
-- **Bugs to fix:**
+
+##### Bugs to fix
   - [ ] Golden Goal
-- **Club System:**
+
+##### Club System
   - [ ] Website
   - [ ] Display info in client's pop-up
   - [ ] Club Match Server (_not gonna happen?_)
   - [ ] Tournament System
   - [ ] Club Inventory
-    - [ ] Club special items
+    - [ ] Special items purchasing
     - [ ] Club uniform
-- **Inventory:**
-  - [X] Limit inventory size (original limit was 70)
-  - [X] Item reselling
+
+##### Inventory
+  - [x] Limit inventory size (original limit was 70)
+  - [x] Item reselling
   - [ ] Item merging
   - [ ] Item exchange (_not gonna happen?_)
-- **History/Ranking:**
+
+##### History/Ranking
   - [ ] Add Shooting, Stealing and Tackling
   - [ ] Calculate average scores and rates
   - [ ] Fix ranking displaying in client
