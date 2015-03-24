@@ -39,7 +39,7 @@ public static ByteBuf decrypt(ByteBuf buffer, boolean header) {
 }
 ```
 
-Because this method used a XOR, it can be used for both encrypting and decrypting.
+This method can be used for both encrypting and decrypting.
 
 ### Endianness
 
