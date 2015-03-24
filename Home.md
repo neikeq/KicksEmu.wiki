@@ -8,4 +8,6 @@ Welcome to the KicksEmu wiki!
 
 [**Directory Tree**](https://github.com/neikeq/KicksEmu/wiki/Directory-Tree)
 
+[**Todo List**](https://github.com/neikeq/KicksEmu/wiki/Todo-List)
+
 [**Packets**](https://github.com/neikeq/KicksEmu/wiki/Packets)
