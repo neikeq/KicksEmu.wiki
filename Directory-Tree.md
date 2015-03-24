@@ -16,7 +16,7 @@ This is a short resume of the repository directories:
   - This folder contains documentation about the game, packets, etc.
 - **misc:**
   - This directory may contain other stuff that may be required for the project.
-  - **admin-panel:**
+  - **admin:**
     - Admin panel designed to make moderation actions easier.
   - **scripts:**
     - This directory may contain scripts to automate some development processes. Mostly written in Python.
