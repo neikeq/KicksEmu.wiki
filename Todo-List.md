@@ -1,5 +1,6 @@
 - **Misc:**
   - [ ] Different password for deleting characters
+  - [ ] Disconnect accounts connected to the running server on startup
   - [ ] Quests system
 - **Bugs to fix:**
   - [ ] Golden Goal
@@ -12,7 +13,7 @@
     - [ ] Club special items
     - [ ] Club uniform
 - **Inventory:**
-  - [ ] Limit inventory size (original limit was 70)
+  - [X] Limit inventory size (original limit was 70)
   - [X] Item reselling
   - [ ] Item merging
   - [ ] Item exchange (_not gonna happen?_)
