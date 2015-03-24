@@ -1,5 +1,6 @@
 - **Misc:**
   - [ ] Different password for deleting characters
+  - [ ] Quests system
 - **Bugs to fix:**
   - [ ] Golden Goal
 - **Club System:**
@@ -12,7 +13,7 @@
     - [ ] Club uniform
 - **Inventory:**
   - [ ] Limit inventory size (original limit was 70)
-  - [ ] Item reselling
+  - [X] Item reselling
   - [ ] Item merging
   - [ ] Item exchange (_not gonna happen?_)
 - **History/Ranking:**
