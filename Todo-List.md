@@ -1,6 +1,6 @@
 ##### Misc
   - [ ] Different password for deleting characters
-  - [ ] Disconnect accounts connected to the running server on startup
+  - [x] Clean possible connected users on startup
   - [ ] Quests system
 
 ##### Bugs to fix
