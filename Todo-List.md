@@ -11,8 +11,9 @@
     - [ ] Club special items
     - [ ] Club uniform
 - **Inventory:**
-  - [ ] Item selling
-  - [ ] Item merge
+  - [ ] Limit inventory size (original limit was 70)
+  - [ ] Item reselling
+  - [ ] Item merging
   - [ ] Item exchange (_not gonna happen?_)
 - **History/Ranking:**
   - [ ] Add Shooting, Stealing and Tackling
