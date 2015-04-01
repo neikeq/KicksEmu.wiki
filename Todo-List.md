@@ -7,6 +7,7 @@
   - [ ] Fix Golden Goal bug
   - [ ] Alternative to MatchBroadcaster for connections lost
   - [ ] Fix possible invalid display of CheckedButtons on result screen
+  - [ ] Avoid rewarding with experience those players who reached the limit
 
 ##### Club System
   - [ ] Website
