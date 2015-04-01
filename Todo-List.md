@@ -5,7 +5,7 @@
   - [ ] Quests system
   - [ ] Make use of stars and diamond rank in room
   - [ ] Display yellow ping icon (not only red and green)
-  - [ ] Optimize stats reset method
+  - [x] Optimize stats reset method
 
 ##### Matchmaking
   - [ ] Fix Golden Goal bug
@@ -35,3 +35,6 @@
   - [ ] Calculate average scores and rates
   - [ ] Fix ranking displaying in client
   - [ ] Fix history and ranking displaying in 'Player Details' pop-up
+
+##### Optimization is needed in many ways
+  - [ ] Multiple MySql calls can be grouped in one
