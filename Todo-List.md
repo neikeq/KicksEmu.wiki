@@ -3,8 +3,10 @@
   - [x] Clean possible connected users on startup
   - [ ] Quests system
 
-##### Bugs to fix
-  - [ ] Golden Goal
+##### Matchmaking
+  - [ ] Fix Golden Goal bug
+  - [ ] Alternative to MatchBroadcaster for connections lost
+  - [ ] Fix possible invalid display of CheckedButtons on result screen
 
 ##### Club System
   - [ ] Website
