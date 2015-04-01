@@ -2,12 +2,15 @@
   - [ ] Different password for deleting characters
   - [x] Clean possible connected users on startup
   - [ ] Quests system
+  - [ ] Make use of stars and diamond rank in room
+  - [ ] Display yellow ping icon (not only red and green)
 
 ##### Matchmaking
   - [ ] Fix Golden Goal bug
-  - [ ] Alternative to MatchBroadcaster for connections lost
+  - [x] Alternative to MatchBroadcaster for lost connections
   - [ ] Fix possible invalid display of CheckedButtons on result screen
-  - [ ] Avoid rewarding with experience those players who reached the limit
+  - [ ] Do not reward with experience to players who already reached the limit
+  - [ ] Notify players in room about level updates after match (maybe products expiration too)
 
 ##### Club System
   - [ ] Website
