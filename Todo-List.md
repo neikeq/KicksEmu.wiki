@@ -1,4 +1,5 @@
 ##### Misc
+  - [ ] Udp ping schedule
   - [ ] Different password for deleting characters
   - [x] Clean possible connected users on startup
   - [ ] Quests system
