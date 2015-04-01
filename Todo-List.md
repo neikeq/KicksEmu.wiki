@@ -12,7 +12,7 @@
   - [ ] Fix possible invalid display of CheckedButtons on result screen
   - [ ] Do not reward with experience to players who already reached the limit
   - [x] Notify players in room about level updates after match
-  - [ ] Notify players in room about bonus stats updates
+  - [x] Notify players in room about bonus stats updates
 
 ##### Club System
   - [ ] Website
