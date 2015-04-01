@@ -5,6 +5,7 @@
   - [ ] Quests system
   - [ ] Make use of stars and diamond rank in room
   - [ ] Display yellow ping icon (not only red and green)
+  - [ ] Optimize stats reset method
 
 ##### Matchmaking
   - [ ] Fix Golden Goal bug
