@@ -37,5 +37,5 @@
   - [ ] Fix history and ranking displaying in 'Player Details' pop-up
 
 ##### Optimization is needed in many ways
-  - [ ] Multiple MySql calls can be grouped in one
+  - [x] Multiple MySql calls can be grouped in one
   - [ ] Optimize ranking calls (may need to re-desing the table structure)
