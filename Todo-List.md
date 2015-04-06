@@ -8,7 +8,7 @@
   - [x] Optimize stats reset method
 
 ##### Matchmaking
-  - [ ] Fix Golden Goal bug
+  - [x] Fix Golden Goal bug
   - [x] Alternative to MatchBroadcaster for lost connections
   - [ ] Fix possible invalid display of CheckedButtons on result screen
   - [ ] Do not reward with experience to players who already reached the limit
@@ -37,5 +37,6 @@
   - [ ] Fix history and ranking displaying in 'Player Details' pop-up
 
 ##### Optimization is needed in many ways
+  - [ ] Reduce channel.write() calls by joining various packets into one
   - [x] Multiple MySql calls can be grouped in one
   - [ ] Optimize ranking calls (may need to re-desing the table structure)
