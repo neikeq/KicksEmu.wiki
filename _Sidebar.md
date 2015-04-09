@@ -1,8 +1,8 @@
 [**Home**](https://github.com/neikeq/KicksEmu/wiki)
 
-[**Setup Guide**](https://github.com/neikeq/KicksEmu/wiki/Setup-Guide)
-
 [**Building**](https://github.com/neikeq/KicksEmu/wiki/Building)
+
+[**Setup Guide**](https://github.com/neikeq/KicksEmu/wiki/Setup-Guide)
 
 [**Directory Tree**](https://github.com/neikeq/KicksEmu/wiki/Directory-Tree)
 
