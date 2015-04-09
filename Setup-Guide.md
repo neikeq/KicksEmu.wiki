@@ -1,10 +1,89 @@
 For building the project check [this guide](https://github.com/neikeq/KicksEmu/wiki/Building).
 
-You can find a short description about the directories
+You can find a short description about directories structure
 [here](https://github.com/neikeq/KicksEmu/wiki/Directory-Tree).
 
-Execute `run.sh` on unix and `run.bat` on windows.
+### Database Creation
 
-If you wish to use a different configuration file, you can pass its name as first argument when running the emulator. If this argument is omitted, the default configuration will be used.
+The projects uses MySQL to store all the data. All the SQL files are located in the directory [/misc/sql](https://github.com/neikeq/KicksEmu/tree/master/misc/sql) For everything to work well you follow these steps:
 
-**Under construction...**
+  - Running **kicksdb.sql**: The main file. It creates the database and all its tables.
+  - The database needs some scheduled events to be created:
+    - **e_sessions_gc.sql**: This event is responsible for deleting all expired sessions in the _sessions_ table every time it runs.
+    - **e_daily_gc.sql**: This event is responsible for deleting all expired _items_, _skills_, _ceres_, _bans_ and rows in the _blacklist_ table every time it runs.
+    - **e_daily_ranking.sql**: Calculates the ranking and monthly ranking (in the _ranking_ table) every day based on the players history.
+    - **e_monthly_rank_reset.sql**: This event resets the monthly ranking/history (setting all of these to 0) every month.
+
+### Users registration
+
+You can find a basic example for user registration and password changing in the [/misc/web](https://github.com/neikeq/KicksEmu/tree/master/misc/web) directory. Keep in mind that this files are only used as a guide to show how password hashing works and how to add a new user to the database. This files are not intended for usage in real scenarios and are not made with security in mind.
+
+### Configuration files
+
+The emulator works with configuration files which are located at [/data/config](https://github.com/neikeq/KicksEmu/tree/master/data/config). This files must finish with the **.properties** extension, otherwise the emulator will ignore them. Only one configuration file can be used for a server instance. Here is a little description of each property:
+
+##### Output properties
+
+| Property | Type | Description |
+|------------------|---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| output.logging | Boolean | Specifies if emulator logs are enabled or disabled. |
+| output.verbosity | Integer | The verbosity level for logs. Range 0-3 (inclusive). Check the [output levels](https://github.com/neikeq/KicksEmu/blob/master/src/main/java/com/neikeq/kicksemu/io/logging/Level.java). |
+
+##### MySql properties
+
+I think the meaning of these properties is obviated so I'll skip the description.
+
+| Property | Type | Default |
+|----------------|---------|-----------|
+| mysql.idle.min | Integer | 5 |
+| mysql.idle.max | Integer | 20 |
+| mysql.user | String | root |
+| mysql.password | String |  |
+| mysql.host | String | 127.0.0.1 |
+| mysql.port | Integer | 3306 |
+| mysql.database | String | kicksdb |
+
+##### Network properties
+
+| Property | Type | Description |
+|-------------------|---------|-----------------------------------------------------------------------------------------------------------------------------|
+| net.type | String | Specify what type of server we are running. Can only be **main** (authentication server) or **game** (game server/channel). |
+| net.backlog | Integer | Default: 50. |
+| net.tcp.bind.port | Integer | Authentication server's port. This port is ignored if the _net.type_ property is set to **game**. |
+
+##### Language property
+
+The **lang** property is a _String_ which equals the language acronym to be used for the localization file in [/data/lang](https://github.com/neikeq/KicksEmu/tree/master/data/lang). E.x.: If this property is set to **_en_**, the server will use the **_lang_en.properties_** file for localization.
+
+##### Game properties
+
+The following properties are only required for servers whose **net.type** property is set to **game**.
+
+| Property | Type | Description |
+|-----------------------|---------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| game.id | Short | The game server id. In case of authentication server this value is ignored and the id is always 0. |
+| game.filter | Short | This filter determines in which tab of the client's server list screen, this server should appear. By default the value is set to 1 (the main tab). More info about different filters is coming soon. |
+| game.name | String | Name of the server to display on the server list screen. |
+| game.address | String | IP address of the server. Required for the client to connect. |
+| game.tcp.port.factor | Short | Port factor for the TCP server. The port to use is equal to the port factor + the __game.id__. Default value is 1200. E.x.: 1 + 1200 = the port for the server to bind to is 1201. |
+| game.udp.port.factor | Short | Same as __game.tcp.port.factor__ but for UDP server. Default value is 1300. |
+| game.level.min | Byte | Minimum player level allowed to join this game server. |
+| game.level.max | Byte | Maximum player level allowed to join this game server. |
+| game.type | String | Determines the type of game server we are running. Check all possible values [here](https://github.com/neikeq/KicksEmu/blob/master/src/main/java/com/neikeq/kicksemu/game/servers/GameServerType.java). |
+| game.rewards.exp | Integer | The experience rewards factor. By default 1. Result: experience * game.rewards.exp. |
+| game.rewards.point | Integer | The points rewards factor. By default 1. Result: points * game.rewards.point. |
+| game.rewards.kash | Integer | Currently ignored. |
+| game.rewards.practice | Boolean | If set to true, players can receive rewards for finishing a training match (requires match to finish at countdown 0 and with atleast 3 goals scored by the player). |
+| game.match.broadcast | Boolean | There is a bug with client which makes players not to be able to communicate each other. In this case the client will send the game udp packets to the server and this one will send it to the target/s. As this is an unneccesary waste of bandwidth for server, I am currently looking for an alternative. |
+
+### Running
+
+For running the emulator after compiling it, you can do either **execute `run.sh` for unix or `run.bat` for windows** to run from the class files or run directly the jar artifacts.
+
+##### Running with custom configuration files
+
+The default configuration file used is **config.properties**, and if this file cannot be found/loaded the configuration will be initialized with the [default values](https://github.com/neikeq/KicksEmu/blob/master/src/main/java/com/neikeq/kicksemu/config/Configuration.java#L33). But in most cases, specially when running a game server, you will need to specify a specific configuration file to be used. This can be done by passing this file name (**not the path**) as the first argument when running the emulator. The file extension **.properties** can be skipped for this argument.
+
+E.x.:
+  - **UNIX**: `./run.sh config` **Windows**: `run.bat config`
+  - **UNIX**: `./run.sh config_game_one` **Windows**: `run.bat config_game_one`
