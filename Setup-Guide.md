@@ -88,6 +88,7 @@ The following properties are only required for servers whose **net.type** proper
 | game.rewards.kash | Integer | Currently ignored. |
 | game.rewards.practice | Boolean | If set to true, players can receive rewards for finishing a training match (requires match to finish at countdown 0 and with atleast 3 goals scored by the player). |
 | game.match.broadcast | Boolean | There is a bug with client which makes players not to be able to communicate each other. In this case the client will send the game udp packets to the server and this one will send it to the target/s. If set to false, server won't broadcasts this packets to the targets. As this is an unneccesary waste of bandwidth for server, I am currently looking for an alternative. |
+| game.match.levelExpWeighting | Boolean | Enables/disables rewards bonus for lower levels based on average level in room. |
 
 ### Running
 
