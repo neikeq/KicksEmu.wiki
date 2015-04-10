@@ -20,18 +20,18 @@ You can find a basic example for user registration and password changing in the 
 
 ### Configuration files
 
-The emulator works with configuration files which are located at [/data/config](https://github.com/neikeq/KicksEmu/tree/master/data/config). This files must finish with the **.properties** extension, otherwise the emulator will ignore them. Only one configuration file can be used for a server instance. Here is a little description of each property:
+The emulator works with configuration files which are located at [/data/config](https://github.com/neikeq/KicksEmu/tree/master/data/config). This files must finish with the **.properties** extension, otherwise the emulator will ignore them. Only one configuration file can be used for a server instance. Here you can find some information about each property:
 
 ##### Output properties
 
 | Property | Type | Description |
 |------------------|---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| output.logging | Boolean | Specifies if emulator logs are enabled or disabled. |
-| output.verbosity | Integer | The verbosity level for logs. Range 0-3 (inclusive). Check the [output levels](https://github.com/neikeq/KicksEmu/blob/master/src/main/java/com/neikeq/kicksemu/io/logging/Level.java). |
+| output.logging | Boolean | Specifies if logs are enabled or disabled. |
+| output.verbosity | Integer | The verbosity level for logging. Range 0-3 (inclusive). Check [output levels](https://github.com/neikeq/KicksEmu/blob/master/src/main/java/com/neikeq/kicksemu/io/logging/Level.java). |
 
 ##### MySql properties
 
-I think the meaning of these properties is obviated so I'll skip the description.
+I think the meaning of these properties is pretty obvious so I'll skip the description.
 
 | Property | Type | Default |
 |----------------|---------|-----------|
@@ -53,7 +53,7 @@ I think the meaning of these properties is obviated so I'll skip the description
 
 ##### Language property
 
-The **lang** property is a _String_ which equals the language acronym to be used for the localization file in [/data/lang](https://github.com/neikeq/KicksEmu/tree/master/data/lang). E.x.: If this property is set to **_en_**, the server will use the **_lang_en.properties_** file for localization.
+The **lang** property is a _String_ which represents the language acronym to be used for the localization file in [/data/lang](https://github.com/neikeq/KicksEmu/tree/master/data/lang). E.x.: If this property is set to **_en_**, the server will use the file **_lang_en.properties_** for localization.
 
 ##### Game properties
 
@@ -62,28 +62,31 @@ The following properties are only required for servers whose **net.type** proper
 | Property | Type | Description |
 |-----------------------|---------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | game.id | Short | The game server id. In case of authentication server this value is ignored and the id is always 0. |
-| game.filter | Short | This filter determines in which tab of the client's server list screen, this server should appear. By default the value is set to 1 (the main tab). More info about different filters is coming soon. |
-| game.name | String | Name of the server to display on the server list screen. |
+| game.filter | Short | This filter determines in which tab of the client's 'server list' screen this server should appear. By default the value is set to 1 (the main tab). More info about different filters is coming soon. |
+| game.name | String | Name of the server to display in the 'server list' screen. |
 | game.address | String | IP address of the server. Required for the client to connect. |
-| game.tcp.port.factor | Short | Port factor for the TCP server. The port to use is equal to the port factor + the __game.id__. Default value is 1200. E.x.: 1 + 1200 = the port for the server to bind to is 1201. |
+| game.tcp.port.factor | Short | Port factor for the TCP server. The port to use is equal to the port factor + the __game.id__. Default value is 1200. E.x.: 1200 + 1 = the port for the server to bind to is 1201. |
 | game.udp.port.factor | Short | Same as __game.tcp.port.factor__ but for UDP server. Default value is 1300. |
 | game.level.min | Byte | Minimum player level allowed to join this game server. |
 | game.level.max | Byte | Maximum player level allowed to join this game server. |
-| game.type | String | Determines the type of game server we are running. Check all possible values [here](https://github.com/neikeq/KicksEmu/blob/master/src/main/java/com/neikeq/kicksemu/game/servers/GameServerType.java). |
-| game.rewards.exp | Integer | The experience rewards factor. By default 1. Result: experience * game.rewards.exp. |
-| game.rewards.point | Integer | The points rewards factor. By default 1. Result: points * game.rewards.point. |
+| game.type | String | Determines the type of game server we are running. Default is NORMAL. Check all possible values [here](https://github.com/neikeq/KicksEmu/blob/master/src/main/java/com/neikeq/kicksemu/game/servers/GameServerType.java). |
+| game.rewards.exp | Integer | The experience rewards factor. By default 1. The final experience reward equals **experience * game.rewards.exp**. E.x.: If set to 2, players will receive double amount experience. |
+| game.rewards.point | Integer | The points rewards factor. By default 1. The final points reward equals: **points * game.rewards.point**. E.x.: If set to 2, players will receive double amount points. |
 | game.rewards.kash | Integer | Currently ignored. |
 | game.rewards.practice | Boolean | If set to true, players can receive rewards for finishing a training match (requires match to finish at countdown 0 and with atleast 3 goals scored by the player). |
-| game.match.broadcast | Boolean | There is a bug with client which makes players not to be able to communicate each other. In this case the client will send the game udp packets to the server and this one will send it to the target/s. As this is an unneccesary waste of bandwidth for server, I am currently looking for an alternative. |
+| game.match.broadcast | Boolean | There is a bug with client which makes players not to be able to communicate each other. In this case the client will send the game udp packets to the server and this one will send it to the target/s. If set to false, server won't broadcasts this packets to the targets. As this is an unneccesary waste of bandwidth for server, I am currently looking for an alternative. |
 
 ### Running
 
-For running the emulator after compiling it, you can do either **execute `run.sh` for unix or `run.bat` for windows** to run from the class files or run directly the jar artifacts.
+For running the emulator after building it, you can do either execute **`./run.sh` for unix** or **`run.bat` for windows** to run the class files or using directly the jar artifacts.
 
 ##### Running with custom configuration files
 
-The default configuration file used is **config.properties**, and if this file cannot be found/loaded the configuration will be initialized with the [default values](https://github.com/neikeq/KicksEmu/blob/master/src/main/java/com/neikeq/kicksemu/config/Configuration.java#L33). But in most cases, specially when running a game server, you will need to specify a specific configuration file to be used. This can be done by passing this file name (**not the path**) as the first argument when running the emulator. The file extension **.properties** can be skipped for this argument.
+The default configuration file used is **config.properties**, and if this file cannot be found/loaded the configuration will be initialized with the [default values](https://github.com/neikeq/KicksEmu/blob/master/src/main/java/com/neikeq/kicksemu/config/Configuration.java#L33). But in most cases, specially when running a game server, you will need to specify a custom configuration file to be used. This can be done by passing this file name (**not the path**) as the first argument when running the emulator. Optionally, the file extension **.properties** can be skipped for this argument.
 
 E.x.:
-  - **UNIX**: `./run.sh config` **Windows**: `run.bat config`
-  - **UNIX**: `./run.sh config_game_one` **Windows**: `run.bat config_game_one`
+
+| Unix | Windows | Description |
+|---------|-----------------------|------------------------------------------------|
+| `./run.sh config` | `run.bat config` | Runs with _data/config/config.properties_ file |
+| `./run.sh config_game_one` | `run.bat config_game_one` | Runs with _data/config/config_game_one.properties_ file |
