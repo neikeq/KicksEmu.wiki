@@ -20,12 +20,25 @@ You can find a basic example for user registration and password changing in the 
 
 ### Configuration files
 
-The emulator works with configuration files which are located at [/data/config](https://github.com/neikeq/KicksEmu/tree/master/data/config). This files must finish with the **.properties** extension, otherwise the emulator will ignore them. Only one configuration file can be used for a server instance. Here you can find some information about each property:
+The emulator works with configuration files which are located at [/data/config](https://github.com/neikeq/KicksEmu/tree/master/data/config). This files must finish with the **.properties** extension, otherwise the emulator will ignore them. Only one configuration file can be used for a server instance.
+
+The following is a list of supported types and can be accessed with its respective static getter in [Configuration](https://github.com/neikeq/KicksEmu/blob/master/src/main/java/com/neikeq/kicksemu/config/Configuration.java):
+
+| Type | Getter |
+|------|--------|
+| Boolean | ```getBoolean(String key)``` |
+| Byte | ```getByte(String key)``` |
+| Short | ```getShort(String key)``` |
+| Integer | ```getInt(String key)``` |
+| String | ```getString(String key)``` |
+| com.neikeq.kicksemu<br>.io.logging.Level | ```getLevel(String key)``` |
+
+Here is some information about each property:
 
 ##### Output properties
 
 | Property | Type | Description |
-|------------------|---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|----------|------|-------------|
 | output.logging | Boolean | Specifies if logs are enabled or disabled. |
 | output.verbosity | Integer | The verbosity level for logging. Range 0-3 (inclusive). Check [output levels](https://github.com/neikeq/KicksEmu/blob/master/src/main/java/com/neikeq/kicksemu/io/logging/Level.java). |
 
@@ -34,7 +47,7 @@ The emulator works with configuration files which are located at [/data/config](
 I think the meaning of these properties is pretty obvious so I'll skip the description.
 
 | Property | Type | Default |
-|----------------|---------|-----------|
+|----------|------|---------|
 | mysql.idle.min | Integer | 5 |
 | mysql.idle.max | Integer | 20 |
 | mysql.user | String | root |
@@ -46,7 +59,7 @@ I think the meaning of these properties is pretty obvious so I'll skip the descr
 ##### Network properties
 
 | Property | Type | Description |
-|-------------------|---------|-----------------------------------------------------------------------------------------------------------------------------|
+|----------|------|-------------|
 | net.type | String | Specify what type of server we are running. Can only be **main** (authentication server) or **game** (game server/channel). |
 | net.backlog | Integer | Default: 50. |
 | net.tcp.bind.port | Integer | Authentication server's port. This port is ignored if the _net.type_ property is set to **game**. |
@@ -60,7 +73,7 @@ The **lang** property is a _String_ which represents the language acronym to be 
 The following properties are only required for servers whose **net.type** property is set to **game**.
 
 | Property | Type | Description |
-|-----------------------|---------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|----------|------|-------------|
 | game.id | Short | The game server id. In case of authentication server this value is ignored and the id is always 0. |
 | game.filter | Short | This filter determines in which tab of the client's 'server list' screen this server should appear. By default the value is set to 1 (the main tab). More info about different filters is coming soon. |
 | game.name | String | Name of the server to display in the 'server list' screen. |
@@ -87,6 +100,6 @@ The default configuration file used is **config.properties**, and if this file c
 E.x.:
 
 | Unix | Windows | Description |
-|---------|-----------------------|------------------------------------------------|
+|------|---------|-------------|
 | `./run.sh config` | `run.bat config` | Runs with _data/config/config.properties_ file |
 | `./run.sh config_game_one` | `run.bat config_game_one` | Runs with _data/config/config_game_one.properties_ file |
