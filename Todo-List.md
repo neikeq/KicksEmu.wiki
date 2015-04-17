@@ -6,6 +6,7 @@
   - [ ] Make use of stars and diamond rank in room
   - [ ] Display yellow ping icon (not only red and green)
   - [x] Optimize stats reset method
+  - [ ] Replace kicksemu.io.logging with java.util.logging (why reinvent the wheel...)
 
 ##### Matchmaking
   - [x] Fix Golden Goal bug
