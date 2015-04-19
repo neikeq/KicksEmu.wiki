@@ -34,7 +34,7 @@
 ##### Inventory
   - [x] Limit inventory size (original limit was 70)
   - [x] Item reselling
-  - [ ] Item merging
+  - [x] Item merging
   - [ ] Item exchange (_not gonna happen?_)
 
 ##### History/Ranking
