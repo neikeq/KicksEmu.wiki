@@ -5,9 +5,8 @@ The project requires **JDK 8**.
 Use `./gradlew` on unix and `gradlew.bat` on windows.
 
 ``` sh
-./gradlew clean
-./gradlew build
 ./gradlew assemble
+./gradlew check
 ```
 
 ### Running:
