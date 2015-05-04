@@ -26,8 +26,6 @@ This is a short resume of the repository directories:
     - All the database files are stored here.
   - **web:**
     - Sources for very basic sign-up and password changing functionality. More of an example than an usable site.
-- **lib:**
-  - This directory contains all the project dependencies.
 - **logs:**
   - This is the directory where all the logs are written to.
   - If logging is enabled, and this folder does not exist, the application will try to create it automatically. In case of failure when creating this folder, logging will be disabled.
