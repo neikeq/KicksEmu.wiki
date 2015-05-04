@@ -94,6 +94,8 @@ The following properties are only required for servers whose **net.type** proper
 
 For running the emulator after building it, you can do either execute **`./run.sh` for unix** or **`run.bat` for windows** to run the class files or using directly the jar artifacts.
 
+[Read this](https://github.com/neikeq/KicksEmu/wiki/Building#running) for more information.
+
 ##### Running with custom configuration files
 
 The default configuration file used is **config.properties**, and if this file cannot be found/loaded the configuration will be initialized with the [default values](https://github.com/neikeq/KicksEmu/blob/master/src/main/java/com/neikeq/kicksemu/config/Configuration.java#L33). But in most cases, specially when running a game server, you will need to specify a custom configuration file to be used. This can be done by passing this file name (**not the path**) as the first argument when running the emulator. Optionally, the file extension **.properties** can be skipped for this argument.
