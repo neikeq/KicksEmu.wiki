@@ -1,17 +1,17 @@
 The project requires **JDK 8**.
 
-### Building and Running with Gradle
+### Building
 
 Use `./gradlew` on unix and `gradlew.bat` on windows.
 
-Build everything:
 ``` sh
 ./gradlew clean
 ./gradlew build
 ./gradlew assemble
 ```
 
-Running:
+### Running:
+
 ``` sh
 ./gradlew run -Pargs="config_game_one"
 ./run.sh config_game_one # this is a shortcut
