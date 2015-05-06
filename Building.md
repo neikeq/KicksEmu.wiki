@@ -30,7 +30,7 @@ You can also run the jar in **build/libs/**, but keep in mind that the **data** 
 ------
 |_run.bat [config_name] [gradle_options...]_|
 
-In this example we run with _data/config/config_game_one.properties_ as config file and _in quiet mode_ (-q or --quiet):
+In this example we run with _data/config/config_game_one.properties_ as configuration file and _in quiet mode_ (-q or --quiet):
 
 `./run.sh config_game_one -q`
 
