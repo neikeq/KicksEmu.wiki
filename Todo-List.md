@@ -36,6 +36,7 @@
   - [x] Item reselling
   - [x] Item merging
   - [ ] Item exchange (_not gonna happen?_)
+  - [ ] Update inventory after reselling item
 
 ##### History/Ranking
   - [ ] Add Shooting, Stealing and Tackling
