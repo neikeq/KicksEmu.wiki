@@ -13,7 +13,7 @@
 ##### Code base
   - [ ] Replace kicksemu.io.logging with java.util.logging (why reinvent the wheel...)
   - [ ] Better implementation of [PlayerCache](https://github.com/neikeq/KicksEmu/blob/master/src/main/java/com/neikeq/kicksemu/game/sessions/PlayerCache.java) with [PlayerInfo](https://github.com/neikeq/KicksEmu/blob/master/src/main/java/com/neikeq/kicksemu/game/characters/PlayerInfo.java) (current one looks ugly and repetitive)
-  - [ ] Sort methods in [MessageBuilder](https://github.com/neikeq/KicksEmu/blob/master/src/main/java/com/neikeq/kicksemu/network/packets/out/MessageBuilder.java) and references in [Message Handlers](https://github.com/neikeq/KicksEmu/tree/master/src/main/java/com/neikeq/kicksemu/network/packets/in/handle) by its respective id in [MessageId](https://github.com/neikeq/KicksEmu/blob/master/src/main/java/com/neikeq/kicksemu/network/packets/MessageId.java)
+  - [x] Sort methods in [MessageBuilder](https://github.com/neikeq/KicksEmu/blob/master/src/main/java/com/neikeq/kicksemu/network/packets/out/MessageBuilder.java) and references in [Message Handlers](https://github.com/neikeq/KicksEmu/tree/master/src/main/java/com/neikeq/kicksemu/network/packets/in/handle) by its respective id in [MessageId](https://github.com/neikeq/KicksEmu/blob/master/src/main/java/com/neikeq/kicksemu/network/packets/MessageId.java)
 
 ##### Matchmaking
   - [x] Fix Golden Goal bug
