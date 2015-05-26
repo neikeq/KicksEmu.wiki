@@ -92,7 +92,7 @@ The following properties are only required for servers whose **net.type** proper
 
 ### Running
 
-For running the emulator after building it, you can do either execute **`./run.sh` for unix** or **`run.bat` for windows** to run the class files or using directly the jar artifacts.
+For running the emulator after building it, you can do either execute **`./run` for unix** or **`run.bat` for windows** to run the class files or using directly the jar artifacts.
 
 [Read this](https://github.com/neikeq/KicksEmu/wiki/Building#running) for more information.
 
@@ -104,5 +104,5 @@ E.x.:
 
 | Unix | Windows | Description |
 |------|---------|-------------|
-| `./run.sh config` | `run.bat config` | Runs with _data/config/config.properties_ file |
-| `./run.sh config_game_one` | `run.bat config_game_one` | Runs with _data/config/config_game_one.properties_ file |
+| `./run config` | `run.bat config` | Runs with _data/config/config.properties_ file |
+| `./run config_game_one` | `run.bat config_game_one` | Runs with _data/config/config_game_one.properties_ file |
