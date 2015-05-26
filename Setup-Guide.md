@@ -75,7 +75,7 @@ The following properties are only required for servers whose **net.type** proper
 | Property | Type | Description |
 |----------|------|-------------|
 | game.id | Short | The game server id. In case of authentication server this value is ignored and the id is always 0. |
-| game.filter | Short | This filter determines in which tab of the client's 'server list' screen this server should appear. By default the value is set to 1 (the main tab). More info about different filters is coming soon. |
+| game.filter | Short | This filter determines in which tab of the client's 'server list' screen this server should appear. By default the value is set to 1 (the main tab). Check [ServerFilters](https://github.com/neikeq/KicksEmu/blob/master/doc/ServerFilters). |
 | game.name | String | Name of the server to display in the 'server list' screen. |
 | game.address | String | IP address of the server. Required for the client to connect. |
 | game.tcp.port.factor | Short | Port factor for the TCP server. The port to use is equal to the port factor + the __game.id__. Default value is 1200. E.x.: 1200 + 1 = the port for the server to bind to is 1201. |
