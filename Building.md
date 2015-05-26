@@ -13,7 +13,7 @@ Use `./gradlew` on unix and `gradlew.bat` on windows.
 
 ``` sh
 ./gradlew run -Pargs="config_game_one"
-./run.sh config_game_one # this is a shortcut
+./run config_game_one # this is a shortcut
 ```
 
 You can also run the jar in **build/libs/**, but keep in mind that the **data** directory must be located at the same directory you are running it from.
@@ -24,7 +24,7 @@ You can also run the jar in **build/libs/**, but keep in mind that the **data** 
 
 |Unix|
 ------
-|_./run.sh [config_name] [gradle_options...]_|
+|_./run [config_name] [gradle_options...]_|
 
 |Windows|
 ------
@@ -32,7 +32,7 @@ You can also run the jar in **build/libs/**, but keep in mind that the **data** 
 
 In this example we run with _data/config/config_game_one.properties_ as configuration file and _in quiet mode_ (-q or --quiet):
 
-`./run.sh config_game_one -q`
+`./run config_game_one -q`
 
 ### Intellij IDEA
 
