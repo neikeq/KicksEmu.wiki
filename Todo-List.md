@@ -8,7 +8,7 @@
   - [ ] Display yellow ping icon (not only red and green)
   - [x] Optimize stats reset method
   - [ ] Validate country value when updating user settings (if the value is invalid and we allow it, the player's client, and others in the same room, will crash)
-  - [ ] Filter functionality in servers list view.
+  - [ ] Filtering in servers list view.
 
 ##### Code base
   - [ ] Replace kicksemu.io.logging with java.util.logging (why reinvent the wheel...)
