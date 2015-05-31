@@ -27,7 +27,7 @@
 ##### Club System
   - [x] Website
   - [x] Display info in client's pop-up
-  - [ ] Club Match Server (_not gonna happen?_)
+  - [ ] Club Match Server
   - [ ] Tournament System
   - [ ] Club Inventory
     - [ ] Special items purchasing
