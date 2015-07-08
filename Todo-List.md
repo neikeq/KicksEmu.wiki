@@ -5,10 +5,11 @@
   - [ ] Quests system.
   - [ ] Random match missions.
   - [ ] Make use of stars and diamond rank in room.
-  - [ ] Display yellow ping icon (not only red and green).
+  - [x] ~~Display yellow ping ray icon (not only red and green).~~
   - [x] ~~Optimize stats reset method.~~
   - [ ] Validate country value when updating user settings (if the value is invalid and we allow it, the player's client, and others in the same room, will crash).
-  - [ ] Filtering in servers list view.
+  - [ ] Correctly filtering in servers list view.
+  - [x] ~~Fix wrong team camera when joining room.~~
 
 ##### Code base
   - [ ] Replace kicksemu.io.logging with java.util.logging (why reinvent the wheel...).
