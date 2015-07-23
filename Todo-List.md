@@ -2,7 +2,7 @@
   - [x] ~~Udp ping schedule.~~
   - [ ] Different password for deleting characters.
   - [x] ~~Clean possible connected users on startup.~~
-  - [ ] Quests system.
+  - [x] ~~Quests system.~~
   - [ ] Random match missions.
   - [ ] Make use of stars and diamond rank in room.
   - [x] ~~Display yellow ping ray icon (not only red and green).~~
