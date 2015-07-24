@@ -60,9 +60,7 @@ I think the meaning of these properties is pretty obvious so I'll skip the descr
 
 | Property | Type | Description |
 |----------|------|-------------|
-| net.type | String | Specify what type of server we are running. Can only be **main** (authentication server) or **game** (game server/channel). |
 | net.backlog | Integer | Default: 50. |
-| net.tcp.bind.port | Integer | Authentication server's port. This port is ignored if the _net.type_ property is set to **game**. |
 
 ##### Language property
 
@@ -70,25 +68,32 @@ The **lang** property is a _String_ which represents the language acronym to be 
 
 ##### Game properties
 
-The following properties are only required for servers whose **net.type** property is set to **game**.
+The next list contains all the properties required for any type of server (game.type).
 
 | Property | Type | Description |
 |----------|------|-------------|
-| game.id | Short | The game server id. In case of authentication server this value is ignored and the id is always 0. |
-| game.filter | Short | This filter determines in which tab of the client's 'server list' screen this server should appear. By default the value is set to 1 (the main tab). Check [ServerFilters](https://github.com/neikeq/KicksEmu/blob/master/doc/ServerFilters). |
+| game.id | Short | The server id. In case of authentication server this value is ignored and the id is always 99. |
+| game.type | String | Determines the type of game server we are running. Default is MAIN. Check all possible values [here](https://github.com/neikeq/KicksEmu/blob/master/src/main/java/com/neikeq/kicksemu/game/servers/ServerType.java). |
+| game.users.max | Short | The maximum number of connected users allowed. |
+| game.tcp.port.factor | Short | Port factor for the Tcp server. The port to use is equal to the port factor + the __game.id__. Default value is 1200. E.x.: 1200 + 1 = the port for the server to bind to is 1201. |
+
+The following properties are only required for servers whose **game.type** property is not set to **main** (game servers).
+
+| Property | Type | Description |
+|----------|------|-------------|
+| game.udp.port.factor | Short | Same as __game.tcp.port.factor__ but for Udp server. Default value is 1300. |
+| game.address | String | Ip address of the server. Required for the client to connect. |
 | game.name | String | Name of the server to display in the 'server list' screen. |
-| game.address | String | IP address of the server. Required for the client to connect. |
-| game.tcp.port.factor | Short | Port factor for the TCP server. The port to use is equal to the port factor + the __game.id__. Default value is 1200. E.x.: 1200 + 1 = the port for the server to bind to is 1201. |
-| game.udp.port.factor | Short | Same as __game.tcp.port.factor__ but for UDP server. Default value is 1300. |
+| game.filter | Short | This filter determines in which tab of the client's 'server list' screen this server should appear. By default the value is set to 1 (the main tab). Check [ServerFilters](https://github.com/neikeq/KicksEmu/blob/master/doc/ServerFilters). |
 | game.level.min | Byte | Minimum player level allowed to join this game server. |
 | game.level.max | Byte | Maximum player level allowed to join this game server. |
-| game.type | String | Determines the type of game server we are running. Default is NORMAL. Check all possible values [here](https://github.com/neikeq/KicksEmu/blob/master/src/main/java/com/neikeq/kicksemu/game/servers/GameServerType.java). |
 | game.rewards.exp | Integer | The experience rewards factor. By default 1. The final experience reward equals **experience * game.rewards.exp**. E.x.: If set to 2, players will receive double amount experience. |
 | game.rewards.point | Integer | The points rewards factor. By default 1. The final points reward equals: **points * game.rewards.point**. E.x.: If set to 2, players will receive double amount points. |
-| game.rewards.kash | Integer | Currently ignored. |
-| game.rewards.practice | Boolean | If set to true, players can receive rewards for finishing a training match (requires match to finish at countdown 0 and with atleast 3 goals scored by the player). |
-| game.match.broadcast | Boolean | There is a bug with client which makes players not to be able to communicate each other. In this case the client will send the game udp packets to the server and this one will send it to the target/s. If set to false, server won't broadcasts this packets to the targets. As this is an unneccesary waste of bandwidth for server, I am currently looking for an alternative. |
-| game.match.levelExpWeighting | Boolean | Enables/disables rewards bonus for lower levels based on average level in room. |
+| game.rewards.cash | Integer | Currently ignored. |
+| game.rewards.practice | Boolean | If set to true, players can receive rewards for finishing a training match (requires match to finish at countdown 0 and with at least 3 goals scored by the player). |
+| game.match.broadcast | Boolean | There is a bug with client which makes players not to be able to communicate each other. In this case the client will send the game udp packets to the server and this one will send it to the target/s. If set to false, server won't broadcasts this packets to the targets. As this is an unnecessary waste of bandwidth for server, I am currently looking for an alternative. |
+| game.match.bonus.lowers | Boolean | Enables/disables rewards bonus for lower levels based on average level in room. |
+| game.proxy.enabled | Boolean | Determines if the server must handle proxy packets. |
 
 ### Running
 
