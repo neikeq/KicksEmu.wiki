@@ -14,8 +14,8 @@ You can type a command by using the pad prefix **#**.
 | Command | Parameters | Description |
 |------|------|------|
 | host | player_name | Set another player as the room host. Usable only by the room's master and moderators. |
-| progress | [ target_level ] | Displays the experience required for the specified level (the next one if the parameter is omitted). |
-| who | { 'host', 'master' } | Displays the name of the room's host/master. |
+| progress | [target_level] | Displays the experience required for the specified level (the next one if the parameter is omitted). |
+| who | {'host', 'master'}, [room_id] | Displays the name of the specified room (the current one if _room_id_ is omitted) host/master. |
 | kick | player_name | Kicks a player from the room. This is useful for moderators which won't need to be the room's master to kick a player. Usable only by the room's master and moderators. |
 | punish | player_name | Disconnects a player from the server. Usable by moderators only. |
 | notice | notice_message | Broadcast a notice message to all the players in the server. Usable by moderators only. |
@@ -29,7 +29,7 @@ You can type a command by using the pad prefix **#**.
 
 | Command | Parameters | Description |
 |------|------|------|
-| save | { 'config', 'lang' } | Save the current configuration or language settings. |
+| save | {'config', 'lang'} | Save the current configuration or language settings. |
 | logs | logs_enabled _- true or false_ | Enables or disables logging. |
 | verb | The verbosity level for logging. Check [output levels](https://github.com/neikeq/KicksEmu/blob/master/src/main/java/com/neikeq/kicksemu/io/logging/Level.java). | Change the output verbosity level. |
 | stop | **none** | Disposes and stops the emulator. |
