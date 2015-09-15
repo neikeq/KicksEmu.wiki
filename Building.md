@@ -34,8 +34,8 @@ In this example we run with _data/config/config_game_one.properties_ as configur
 
 `./run config_game_one -q`
 
-### Intellij IDEA
+### Intellij IDEA 14
 
-The project can be build using version 14.0 of Intellij IDEA.
-
-**Note:** Make sure the `Project language level` in `Project Structure > Project Settings > Project` is set to 8 or higher.
+- You will need to [import the Project from Gradle Model](https://www.jetbrains.com/idea/help/importing-project-from-gradle-model.html).
+- You will also need to specify the [Path to Git executable](https://www.jetbrains.com/idea/help/git.html) if you want git integration with the IDE.
+- Make sure that the [Project language level](https://www.jetbrains.com/idea/help/project-general-settings-page.html#project_language_level) is set to 8.0.
