@@ -9,7 +9,7 @@ Use `./gradlew` on unix and `gradlew.bat` on windows.
 ./gradlew check
 ```
 
-### Running:
+### Running
 
 ``` sh
 ./gradlew run -Pargs="config_game_one"
@@ -18,7 +18,7 @@ Use `./gradlew` on unix and `gradlew.bat` on windows.
 
 You can also run the jar in **build/libs/**, but keep in mind that the **data** directory must be located at the same directory you are running it from.
 
-### Usage of shortcut
+### Run Shortcut
 
 **The first argument must always be the config file name!**
 
