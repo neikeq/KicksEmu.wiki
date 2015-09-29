@@ -93,6 +93,7 @@ The following properties are only required for servers whose **game.type** prope
 | game.rewards.practice | Boolean | If set to true, players can receive rewards for finishing a training match (requires match to finish at countdown 0 and with at least 3 goals scored by the player). |
 | game.match.broadcast | Boolean | There is a bug with client which makes players not to be able to communicate each other. In this case the client will send the game udp packets to the server and this one will send it to the target/s. If set to false, server won't broadcasts this packets to the targets. As this is an unnecessary waste of bandwidth for server, I am currently looking for an alternative. |
 | game.match.bonus.lowers | Boolean | Enables/disables rewards bonus for lower levels based on average level in room. |
+| game.match.result.force | Boolean | If enabled, match will end forcibly when a player disconnects. Otherwise the match will continue until it finishes either by timeout or golden goal. |
 | game.proxy.enabled | Boolean | Determines if the server must handle proxy packets. |
 
 ### Running
