@@ -21,9 +21,12 @@ You can type a command by using the pad prefix **#**.
 | notice | notice_message | Broadcast a notice message to all the players in the server. Usable by moderators only. |
 | observer | **_none_** | Enables or disables observer mode. If the player is in a room, he must leave it and rejoin to use the new mode. Usable by moderators only. |
 | visible | **_none_** | Enables or disables visibility in lobby. Usable by moderators only. |
-| goldentime | duration _- Format H:m (hours and minutes). If the duration equals 0:0 (or just 0), the custom golden time is disabled._ | Manages custom golden time schedules. Usable by moderators only. This command won't affect normal golden time scheduled. |
+| goldentime | [duration] _- Format H:m (hours and minutes). If the duration equals 0:0 (or just 0), the custom golden time is disabled._ | Manages custom golden time schedules. Usable by moderators only. This command won't affect normal golden time scheduled. If the _duration_ parameter is omitted, it prints if golden time is active or not. |
+| clubtime | [duration] _- Format H:m (hours and minutes). If the duration equals 0:0 (or just 0), the custom club time is disabled._ | Manages custom club time schedules. Usable by moderators only. This command won't affect normal club time scheduled. If the _duration_ parameter is omitted, it prints if club time is active or not. |
 | block | player_name | Add a player to the ignore list. |
 | unblock | player_name | Remove a player from the ignore list. |
+| gt | **_none_** | Displays the remaining minutes for the next golden time to start, if there is any golden time scheduled that day. |
+| ct | **_none_** | Displays the remaining minutes for the next club time to start, if there is any club time scheduled that day. |
 
 #### Server terminal commands:
 
@@ -35,5 +38,7 @@ You can type a command by using the pad prefix **#**.
 | stop | **none** | Disposes and stops the emulator. |
 | notice | notice_message | Broadcast a notice message to all the players in the server. |
 | stats | **none** | Display the server statistics. |
-| goldentime | duration _- Format H:m (hours and minutes). If the duration equals 0:0 (or just 0), the custom golden time is disabled._ | Manages custom golden time schedules. This command won't affect normal golden time scheduled. |
-| gt | **none** | Checks if golden time is active or not. |
+| goldentime | [duration] _- Format H:m (hours and minutes). If the duration equals 0:0 (or just 0), the custom golden time is disabled._ | Manages custom golden time schedules. This command won't affect normal golden time scheduled. If the _duration_ parameter is omitted, it prints if golden time is active or not. |
+| clubtime | [duration] _- Format H:m (hours and minutes). If the duration equals 0:0 (or just 0), the custom club time is disabled._ | Manages custom club time schedules. This command won't affect normal club time scheduled. If the _duration_ parameter is omitted, it prints if club time is active or not. |
+| gt | **_none_** | Displays the remaining minutes for the next golden time to start, if there is any golden time scheduled that day. |
+| ct | **_none_** | Displays the remaining minutes for the next club time to start, if there is any club time scheduled that day. |
