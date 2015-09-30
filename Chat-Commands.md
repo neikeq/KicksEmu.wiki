@@ -16,6 +16,7 @@ You can type a command by using the pad prefix **#**.
 | host | player_name | Set another player as the room host. Usable only by the room's master and moderators. |
 | progress | [target_level] | Displays the experience required for the specified level (the next one if the parameter is omitted). |
 | who | {'host', 'master'}, [room_id] | Displays the name of the specified room (the current one if _room_id_ is omitted) host/master. |
+| challenge | {'cancel'} | **_cancel_**: Cancels the current challenge in club match sever. |
 | kick | player_name | Kicks a player from the room. This is useful for moderators which won't need to be the room's master to kick a player. Usable only by the room's master and moderators. |
 | punish | player_name | Disconnects a player from the server. Usable by moderators only. |
 | notice | notice_message | Broadcast a notice message to all the players in the server. Usable by moderators only. |
