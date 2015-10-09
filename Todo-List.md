@@ -26,9 +26,9 @@
   - [x] ~~Reconnecting system.~~
 
 ##### Club System
-  - [x] ~~Website~~.
-  - [x] ~~Display info in client's pop-up~~.
-  - [ ] Club Match Server.
+  - [x] ~~Website.~~
+  - [x] ~~Display info in client's pop-up.~~
+  - [ ] ~~Club Match Server.~~
   - [ ] Tournament System.
   - [ ] Club Inventory.
     - [ ] Special items purchasing.
