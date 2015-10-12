@@ -77,7 +77,7 @@ The next list contains all the properties required for any type of server (game.
 | game.users.max | Short | The maximum number of connected users allowed. |
 | game.tcp.port.factor | Short | Port factor for the Tcp server. The port to use is equal to the port factor + the __game.id__. Default value is 1200. E.x.: 1200 + 1 = the port for the server to bind to is 1201. |
 
-The following properties are only required for servers whose **game.type** property is not set to **main** (game servers).
+**NOTE:** The following properties are only required for servers whose **game.type** property is not set to **main** (game servers).
 
 | Property | Type | Description |
 |----------|------|-------------|
@@ -95,6 +95,26 @@ The following properties are only required for servers whose **game.type** prope
 | game.match.bonus.lowers | Boolean | Enables/disables rewards bonus for lower levels based on average level in room. |
 | game.match.result.force | Boolean | If enabled, match will end forcibly when a player disconnects. Otherwise the match will continue until it finishes either by timeout or golden goal. |
 | game.proxy.enabled | Boolean | Determines if the server must handle proxy packets. |
+
+##### Table properties
+
+The following properties are optional and allows to override table file names (not to be confused with the path).
+
+| Property | Type |
+|----------|------|
+| table.skill | String |
+| table.cele | String |
+| table.learn | String |
+| table.item.free | String |
+| table.item | String |
+| table.bonus | String |
+| table.option | String |
+| table.level | String |
+| table.mission | String |
+| table.golden.time | String |
+| table.club.time | String |
+| table.tips | String |
+
 
 ### Running
 
