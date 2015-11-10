@@ -41,6 +41,7 @@
   - [x] ~~Item merging.~~
   - [ ] Item exchange (_not gonna happen?_).
   - [ ] Update inventory after reselling item.
+  - [ ] Add Random Box item.
 
 ##### History/Ranking
   - [ ] Add Shooting, Stealing and Tackling.
