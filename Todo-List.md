@@ -3,13 +3,14 @@
   - [ ] Different password for deleting characters.
   - [x] ~~Clean possible connected users on startup.~~
   - [x] ~~Quests system.~~
-  - [ ] Random match missions.
-  - [ ] Make use of stars and diamond rank in room.
+  - [x] ~~Random match missions.~~
+  - [ ] Make use of stars and diamond emblems in room.
   - [x] ~~Display yellow ping ray icon (not only red and green).~~
   - [x] ~~Optimize stats reset method.~~
-  - [ ] Validate country value when updating user settings (if the value is invalid and we allow it, the player's client, and others in the same room, will crash).
-  - [ ] Correctly filtering in servers list view.
+  - [ ] Validate country when updating user settings.
+  - [ ] Check servers filtering and fix it if not working properly.
   - [x] ~~Fix wrong team camera when joining room.~~
+  - [ ] Update packets documentation (I cannot remember the last time I touched it...)
 
 ##### Code base
   - [ ] Replace kicksemu.io.logging with java.util.logging (why reinvent the wheel...).
@@ -32,7 +33,7 @@
   - [ ] Tournament System.
   - [ ] Club Inventory.
     - [ ] Special items purchasing.
-    - [ ] Club uniform.
+    - [x] ~~Club uniform.~~
 
 ##### Inventory
   - [x] ~~Limit inventory size (original limit was 70).~~
@@ -50,4 +51,4 @@
 ##### Optimization is needed in many ways
   - [x] ~~Reduce channel.write() calls by joining various packets into one.~~
   - [x] ~~Multiple MySql calls can be grouped in one.~~
-  - [ ] Optimize ranking calls (may need to re-desing the table structure).
+  - [ ] Optimize ranking calls (may need to redesign the table structure).
