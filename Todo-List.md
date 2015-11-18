@@ -10,7 +10,8 @@
   - [ ] Validate country when updating user settings.
   - [ ] Check servers filtering and fix it if not working properly.
   - [x] ~~Fix wrong team camera when joining room.~~
-  - [ ] Update packets documentation (I cannot remember the last time I touched it...)
+  - [ ] Update packets documentation (I cannot remember the last time I touched it...).
+  - [ ] Schedule NextTip message broadcasting in rooms.
 
 ##### Code base
   - [ ] Replace kicksemu.io.logging with java.util.logging (why reinvent the wheel...).
