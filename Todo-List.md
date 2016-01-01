@@ -12,6 +12,7 @@
   - [x] ~~Fix wrong team camera when joining room.~~
   - [ ] Update packets documentation (I cannot remember the last time I touched it...).
   - [ ] Schedule NextTip message broadcasting in rooms.
+  - [ ] Rename NextTip message to something like Notification (the message includes a Tip and ClubTime, GoldenTime, TournamentTime information)
 
 ##### Code base
   - [ ] Replace kicksemu.io.logging with java.util.logging (why reinvent the wheel...).
@@ -21,7 +22,7 @@
 ##### Matchmaking
   - [x] ~~Fix Golden Goal bug.~~
   - [x] ~~Alternative to MatchBroadcaster for lost connections.~~
-  - [ ] Fix possible invalid display of CheckedButtons on result screen.
+  - [ ] Fix possible invalid display of checked buttons on result screen.
   - [x] ~~Do not reward with experience to players who already reached the limit.~~
   - [x] ~~Notify players in room about level updates after match.~~
   - [x] ~~Notify players in room about bonus stats updates.~~
@@ -50,7 +51,7 @@
   - [ ] Fix ranking displaying in client.
   - [ ] Fix history and ranking displaying in 'Player Details' pop-up.
 
-##### Optimization is needed in many ways
+##### Optimizations
   - [x] ~~Reduce channel.write() calls by joining various packets into one.~~
   - [x] ~~Multiple MySql calls can be grouped in one.~~
-  - [ ] Optimize ranking calls (may need to redesign the table structure).
+  - [ ] Optimize ranking queries (may need to re-design the table structure).
