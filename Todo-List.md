@@ -13,6 +13,8 @@
   - [ ] Update packets documentation (I cannot remember the last time I touched it...).
   - [ ] Schedule NextTip message broadcasting in rooms.
   - [ ] Rename NextTip message to something like Notification (the message includes a Tip and ClubTime, GoldenTime, TournamentTime information)
+  - [ ] Find a way to stop displaying the _Mission completed_ message on the match results screen, after all missions are completed.
+  - [ ] Add a debug.enabled property in the configuration files. If enabled, some emulator behaviours will be disabled to ease debugging, like session closing on ping timeout.
 
 ##### Code base
   - [ ] Replace kicksemu.io.logging with java.util.logging (why reinvent the wheel...).
